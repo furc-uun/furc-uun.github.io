@@ -43,5 +43,7 @@ Bu proje tamamen statik olarak çalışır. Kullanıcıların parola testi arac�
 Projeyi kendi bilgisayarınızda incelemek için depoyu klonlayıp `index.html` dosyasını tarayıcınızda açmanız yeterlidir:
 
 ```bash
-git clone [https://github.com/furc-uun/furc-uun.github.io.git](https://github.com/furc-uun/furc-uun.github.io.git)
+git clone https://github.com/furc-uun/furc-uun.github.io.git
 cd furc-uun.github.io
+```
+
